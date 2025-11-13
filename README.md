@@ -5,7 +5,7 @@ This repository contains a high‑performance real‑time image processing pipel
 It captures frames from the Android camera, processes them in C++ using OpenCV, renders them via OpenGL ES,  
 and exposes the processed frame to the web via a TypeScript viewer.
 
----
+----
 
 # 📘 System Architecture  
 ![Architecture](images/architecture.png)
