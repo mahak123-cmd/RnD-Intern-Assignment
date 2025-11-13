@@ -95,5 +95,5 @@ http://localhost:8080
 ---
 
 # 👨‍💻 Author  
-**Lovkush Sharma**  
+**Mahak Nigam**  
 R&D Intern Assignment – 2025  
